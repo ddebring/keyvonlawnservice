@@ -1,0 +1,546 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyvon Lawn Service | Professional Lawn Care in Crestview, FL</title>
+    <meta name="description" content="Reliable, professional lawn care services in Crestview, Florida. Mowing, edging, weed control, and property maintenance. Call 850-333-4825.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .clip-path-slant { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        /* Smooth fade in animation classes */
+        .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #2E7D32; }
+    </style>
+</head>
+<body class="antialiased text-gray-600 bg-white selection:bg-[#2E7D32] selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-8 h-8 bg-[#2E7D32] rounded-lg flex items-center justify-center text-white">
+                        <span class="font-bold text-lg tracking-tighter">K</span>
+                    </div>
+                    <span class="font-semibold text-xl tracking-tight text-gray-900">Keyvon<span class="text-[#2E7D32]">Lawn</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-gray-600 hover:text-[#2E7D32] transition-colors">Services</a>
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-[#2E7D32] transition-colors">About</a>
+                    <a href="#process" class="text-sm font-medium text-gray-600 hover:text-[#2E7D32] transition-colors">Process</a>
+                    <a href="#reviews" class="text-sm font-medium text-gray-600 hover:text-[#2E7D32] transition-colors">Reviews</a>
+                    <a href="#contact" class="bg-[#2E7D32] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#1B5E20] transition-all shadow-sm hover:shadow-md">
+                        Get Free Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-500 hover:text-gray-900 focus:outline-none">
+                        <iconify-icon icon="solar:hamburger-menu-linear" width="28"></iconify-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 top-16 shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2E7D32] hover:bg-gray-50">Services</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2E7D32] hover:bg-gray-50">About</a>
+                <a href="#reviews" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2E7D32] hover:bg-gray-50">Reviews</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-[#2E7D32] font-semibold bg-green-50">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center pt-16 overflow-hidden">
+        <!-- Background Image with Parallax-like feel -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=2000&amp;q=80" alt="Beautiful green lawn in Crestview FL" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-gray-900/60 via-gray-900/40 to-gray-900/80"></div>
+            <div class="absolute inset-0 bg-[#2E7D32]/20 mix-blend-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white w-full">
+            <div class="fade-in-up">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm text-xs font-medium text-white mb-6">
+                    <iconify-icon icon="solar:map-point-linear"></iconify-icon>
+                    Serving Crestview, FL &amp; Surroundings
+                </span>
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-semibold tracking-tight leading-[1.1] mb-6 drop-shadow-sm">
+                    Professional Lawn Care <br class="hidden md:block">
+                    <span class="text-green-200">Services in Crestview.</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                    Reliable. Affordable. High-quality lawn maintenance you can trust. Locally owned and dedicated to making your yard look its best.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="tel:8503334825" class="w-full sm:w-auto px-8 py-4 bg-[#2E7D32] hover:bg-[#1B5E20] text-white rounded-xl font-semibold transition-all transform hover:-translate-y-1 hover:shadow-lg flex items-center justify-center gap-2 text-base">
+                        <iconify-icon icon="solar:phone-calling-linear" width="20"></iconify-icon>
+                        Call/Text: 850-333-4825
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white rounded-xl font-medium transition-all flex items-center justify-center gap-2 text-base">
+                        Get a Free Quote
+                        <iconify-icon icon="solar:arrow-right-linear" width="20"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Signals Bar -->
+    <div class="bg-white border-b border-gray-100 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-8">
+                <div class="flex items-center gap-3 justify-center md:justify-start group cursor-default">
+                    <div class="p-2 bg-green-50 text-[#2E7D32] rounded-lg group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:home-smile-linear" width="24"></iconify-icon>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 text-sm">Locally Owned</h4>
+                        <p class="text-xs text-gray-500">Based in Crestview</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start group cursor-default">
+                    <div class="p-2 bg-green-50 text-[#2E7D32] rounded-lg group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:verified-check-linear" width="24"></iconify-icon>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 text-sm">Reliable</h4>
+                        <p class="text-xs text-gray-500">Quality Guaranteed</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start group cursor-default">
+                    <div class="p-2 bg-green-50 text-[#2E7D32] rounded-lg group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:wallet-money-linear" width="24"></iconify-icon>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 text-sm">Affordable</h4>
+                        <p class="text-xs text-gray-500">Fair, Upfront Pricing</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start group cursor-default">
+                    <div class="p-2 bg-green-50 text-[#2E7D32] rounded-lg group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:clock-circle-linear" width="24"></iconify-icon>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 text-sm">Fast Response</h4>
+                        <p class="text-xs text-gray-500">Easy Scheduling</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-28 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="w-full lg:w-1/2 relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-green-100 rounded-full blur-2xl opacity-60"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-[#2E7D32] rounded-full blur-3xl opacity-10"></div>
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Landscaper working in Crestview" class="relative rounded-2xl shadow-xl border border-gray-100 w-full object-cover aspect-[4/3]">
+                    <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-xl border border-gray-100 shadow-lg">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-[#2E7D32] rounded-full p-1 text-white">
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                            </div>
+                            <p class="text-sm font-medium text-gray-900">"Keyvon Lawn Service transformed my yard. Highly recommend!"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-[#2E7D32] font-medium tracking-wide text-sm mb-3 uppercase">About Us</h2>
+                    <h3 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900 mb-6">Reliable Lawn Care You Can Trust in Crestview.</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed font-light text-lg">
+                        At Keyvon Lawn Service, we understand that your lawn is the first thing people see. We are a locally owned and operated business dedicated to providing Crestview homeowners with reliable, professional, and affordable lawn care solutions.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                        Whether you need weekly mowing, seasonal cleanup, or precise edging, we treat every property as if it were our own. We show up on time, do the job right, and leave your yard looking pristine.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-[#2E7D32] mt-1" width="20"></iconify-icon>
+                            <span class="text-gray-700">Committed to 100% customer satisfaction</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-[#2E7D32] mt-1" width="20"></iconify-icon>
+                            <span class="text-gray-700">Modern equipment for a clean, precise cut</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-[#2E7D32] mt-1" width="20"></iconify-icon>
+                            <span class="text-gray-700">Licensed and dedicated local professionals</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-[#2E7D32] font-medium tracking-wide text-sm mb-3 uppercase">Our Services</h2>
+                <h3 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900 mb-4">Complete Lawn Maintenance</h3>
+                <p class="text-gray-600 font-light text-lg">We offer a full range of services to keep your property looking its best year-round.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:scissors-square-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Lawn Mowing</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Regular scheduled mowing to maintain the perfect height and health of your grass. Includes blowing off hard surfaces.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:leaf-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Weed Control</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Targeted treatments to remove unsightly weeds from your flower beds, driveway cracks, and lawn areas.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:ruler-pen-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Edging &amp; Trimming</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Crisp, clean edges along driveways, sidewalks, and landscape beds for a professional finish.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:tree-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Hedge &amp; Bush Trimming</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Shaping and pruning of shrubs and hedges to promote healthy growth and tidy appearance.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:broom-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Yard Cleanups</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Overgrown yard? We handle debris removal, leaf cleanup, and general property tidying.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-[#2E7D32] mb-4 group-hover:bg-[#2E7D32] group-hover:text-white transition-colors">
+                        <iconify-icon icon="solar:home-add-linear" width="24"></iconify-icon>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Property Maintenance</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Comprehensive maintenance packages for residential and commercial properties.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-flex items-center gap-2 text-[#2E7D32] font-semibold hover:text-[#1B5E20] transition-colors">
+                    Get a custom quote for your yard
+                    <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-[#2E7D32] font-medium tracking-wide text-sm mb-3 uppercase">How It Works</h2>
+                <h3 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">Simple, Hassle-Free Service</h3>
+            </div>
+
+            <div class="relative">
+                <!-- Line connector for desktop -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gray-100 -translate-y-1/2 z-0"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 text-center hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 mx-auto bg-gray-900 text-white rounded-full flex items-center justify-center font-bold mb-4 ring-4 ring-white">1</div>
+                        <h4 class="font-semibold text-gray-900 mb-2">Contact Us</h4>
+                        <p class="text-sm text-gray-500">Call, text, or fill out the form to let us know what you need.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 text-center hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 mx-auto bg-gray-900 text-white rounded-full flex items-center justify-center font-bold mb-4 ring-4 ring-white">2</div>
+                        <h4 class="font-semibold text-gray-900 mb-2">Get Free Quote</h4>
+                        <p class="text-sm text-gray-500">We'll provide a fair, transparent estimate for the job.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 text-center hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 mx-auto bg-[#2E7D32] text-white rounded-full flex items-center justify-center font-bold mb-4 ring-4 ring-white">3</div>
+                        <h4 class="font-semibold text-gray-900 mb-2">We Do The Work</h4>
+                        <p class="text-sm text-gray-500">Our team arrives on schedule and completes the job to perfection.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 text-center hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 mx-auto bg-gray-900 text-white rounded-full flex items-center justify-center font-bold mb-4 ring-4 ring-white">4</div>
+                        <h4 class="font-semibold text-gray-900 mb-2">Enjoy Your Lawn</h4>
+                        <p class="text-sm text-gray-500">Relax and enjoy your beautiful outdoor space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-[#2E7D32] font-medium tracking-wide text-sm mb-3 uppercase">Social Proof</h2>
+                    <h3 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">What Locals Say</h3>
+                </div>
+                <div class="flex gap-1 mt-4 md:mt-0">
+                    <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="24"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="24"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="24"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="24"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="24"></iconify-icon>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="flex items-center gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-sm italic">"Keyvon Lawn Service is fantastic. They are always on time and my yard has never looked better. Best lawn care in Crestview hands down."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-xs">SM</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-900">Sarah M.</p>
+                            <p class="text-xs text-gray-400">Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="flex items-center gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-sm italic">"Very professional and affordable. I hired them for a yard cleanup and they exceeded my expectations. Highly recommended!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-xs">JD</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-900">James D.</p>
+                            <p class="text-xs text-gray-400">Local Resident</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="flex items-center gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-yellow-400" width="16"></iconify-icon>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-sm italic">"Finally found a reliable lawn guy. Good communication, easy payment, and great work every week."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-xs">MR</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-900">Mike R.</p>
+                            <p class="text-xs text-gray-400">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Info -->
+                <div>
+                    <h2 class="text-[#2E7D32] font-medium tracking-wide text-sm mb-3 uppercase">Contact Us</h2>
+                    <h3 class="text-3xl md:text-5xl font-semibold tracking-tight text-gray-900 mb-6">Ready to Transform Your Lawn?</h3>
+                    <p class="text-gray-600 mb-8 text-lg font-light">Get a free, no-obligation quote today. Call, text, or fill out the form and we'll get back to you shortly.</p>
+                    
+                    <div class="space-y-6">
+                        <a href="tel:8503334825" class="flex items-center gap-4 group p-4 border border-gray-100 rounded-xl hover:border-[#2E7D32] hover:bg-green-50 transition-colors cursor-pointer">
+                            <div class="w-12 h-12 bg-[#2E7D32] text-white rounded-lg flex items-center justify-center">
+                                <iconify-icon icon="solar:phone-calling-linear" width="24"></iconify-icon>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Call or Text Now</p>
+                                <p class="text-xl font-bold text-gray-900 group-hover:text-[#2E7D32] transition-colors">850-333-4825</p>
+                            </div>
+                        </a>
+                        
+                        <div class="flex items-center gap-4 p-4 border border-gray-100 rounded-xl">
+                            <div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-lg flex items-center justify-center">
+                                <iconify-icon icon="solar:map-point-linear" width="24"></iconify-icon>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Service Area</p>
+                                <p class="text-lg font-semibold text-gray-900">Crestview, FL &amp; Surroundings</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 shadow-sm">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-lg border-gray-200 bg-white border focus:border-[#2E7D32] focus:ring-1 focus:ring-[#2E7D32] outline-none transition-all text-sm" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-lg border-gray-200 bg-white border focus:border-[#2E7D32] focus:ring-1 focus:ring-[#2E7D32] outline-none transition-all text-sm" placeholder="(850) 555-0123">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Address</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border-gray-200 bg-white border focus:border-[#2E7D32] focus:ring-1 focus:ring-[#2E7D32] outline-none transition-all text-sm" placeholder="Street Address in Crestview">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Service Needed</label>
+                            <div class="relative">
+                                <select class="w-full px-4 py-3 rounded-lg border-gray-200 bg-white border focus:border-[#2E7D32] focus:ring-1 focus:ring-[#2E7D32] outline-none transition-all text-sm appearance-none text-gray-600">
+                                    <option>Lawn Mowing</option>
+                                    <option>Weed Control</option>
+                                    <option>Yard Cleanup</option>
+                                    <option>Hedge Trimming</option>
+                                    <option>Other</option>
+                                </select>
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none"></iconify-icon>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Message</label>
+                            <textarea rows="3" class="w-full px-4 py-3 rounded-lg border-gray-200 bg-white border focus:border-[#2E7D32] focus:ring-1 focus:ring-[#2E7D32] outline-none transition-all text-sm" placeholder="Tell us about your lawn needs..."></textarea>
+                        </div>
+                        <button type="button" class="w-full py-3.5 bg-[#2E7D32] hover:bg-[#1B5E20] text-white font-semibold rounded-lg shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-2 mt-2">
+                            Send Quote Request
+                            <iconify-icon icon="solar:plain-linear" width="20"></iconify-icon>
+                        </button>
+                    </form>
+                    <p class="text-xs text-gray-400 mt-4 text-center">We respect your privacy. Your information is safe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map/Service Area Placeholder -->
+    <section class="h-64 bg-gray-200 relative overflow-hidden group">
+        <!-- Simulated Map Background -->
+        <div class="absolute inset-0 opacity-40 bg-[url('https://upload.wikimedia.org/wikipedia/commons/e/ec/USA_Florida_location_map.svg')] bg-cover bg-center grayscale"></div>
+        <div class="absolute inset-0 flex items-center justify-center bg-gray-900/10 group-hover:bg-gray-900/5 transition-colors">
+            <div class="bg-white px-6 py-3 rounded-xl shadow-lg flex items-center gap-2 animate-bounce">
+                <iconify-icon icon="solar:map-point-bold" class="text-[#2E7D32]" width="24"></iconify-icon>
+                <span class="font-semibold text-gray-900">Proudly Serving Crestview, FL</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1F1F1F] text-white py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-center md:text-left">
+                    <span class="font-semibold text-xl tracking-tight text-white">Keyvon<span class="text-[#2E7D32]">Lawn</span></span>
+                    <p class="text-gray-400 text-sm mt-2 max-w-xs">Reliable lawn care services in Crestview, Florida. Quality you can trust.</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-8 text-sm text-gray-300">
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+                <div class="text-center md:text-right">
+                    <a href="tel:8503334825" class="text-xl font-bold text-white hover:text-[#2E7D32] transition-colors block">850-333-4825</a>
+                    <span class="text-xs text-gray-500">© 2023 Keyvon Lawn Service. All rights reserved.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-gray-200 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] md:hidden z-50 flex gap-3">
+        <a href="tel:8503334825" class="flex-1 bg-[#2E7D32] text-white py-3 rounded-lg font-semibold text-center flex items-center justify-center gap-2 shadow-sm">
+            <iconify-icon icon="solar:phone-calling-linear" width="20"></iconify-icon>
+            Call Now
+        </a>
+        <a href="#contact" class="flex-1 bg-gray-100 text-gray-900 py-3 rounded-lg font-semibold text-center flex items-center justify-center gap-2 shadow-sm">
+            Get Quote
+        </a>
+    </div>
+
+    <script>
+        // Simple Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Shrink Navbar on Scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-sm');
+                navbar.classList.add('bg-white/95');
+            } else {
+                navbar.classList.remove('shadow-sm');
+                navbar.classList.remove('bg-white/95');
+            }
+        });
+    </script>
+
+</body></html>
